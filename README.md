@@ -1,4 +1,4 @@
-# Gazwan Nagm · Ghazwan Najm ·غزوان نجم
+# Gazwan Nagm · Ghazwan Najm · غزوان نجم
 
 Senior Backend Developer & Team Lead in Baghdad. For 7+ years I've built national-scale systems for telecom, government and fintech, mostly in .NET Core and C#.
 
